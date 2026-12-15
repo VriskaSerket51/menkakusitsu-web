@@ -7,8 +7,8 @@
  */
 
 export type GetBbsCommentListParams = {
-board: string;
-postId: number;
-commentPage: number;
-commentListSize: number;
+  board: string;
+  postId: number;
+  commentPage: number;
+  commentListSize: number;
 };

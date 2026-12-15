@@ -7,7 +7,7 @@
  */
 
 export type GetBbsPostListParams = {
-board: string;
-postPage: number;
-postListSize: number;
+  board: string;
+  postPage: number;
+  postListSize: number;
 };

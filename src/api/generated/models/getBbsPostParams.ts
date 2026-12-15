@@ -7,6 +7,6 @@
  */
 
 export type GetBbsPostParams = {
-board: string;
-postId: number;
+  board: string;
+  postId: number;
 };

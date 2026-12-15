@@ -7,5 +7,5 @@
  */
 
 export type GetIdbotMessageParams = {
-chatInput: string;
+  chatInput: string;
 };

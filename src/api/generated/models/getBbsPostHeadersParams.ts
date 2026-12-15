@@ -7,5 +7,5 @@
  */
 
 export type GetBbsPostHeadersParams = {
-board: string;
+  board: string;
 };

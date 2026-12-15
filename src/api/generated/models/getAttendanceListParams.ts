@@ -7,9 +7,9 @@
  */
 
 export type GetAttendanceListParams = {
-/**
- * @minimum 1
- * @maximum 2
- */
-when: number;
+  /**
+   * @minimum 1
+   * @maximum 2
+   */
+  when: number;
 };

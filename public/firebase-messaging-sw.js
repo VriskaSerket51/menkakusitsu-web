@@ -3,9 +3,9 @@ const localHost = /^(localhost|.*\.localhost|.*\.local|\[?::1\]?|0\.0\.0\.0|127(
 const explicitlyEnabled = new URL(self.location.href).searchParams.get("firebase") === "enabled";
 if (!localHost || explicitlyEnabled) {
   try {
-      importScripts("https://www.gstatic.com/firebasejs/12.19.0/firebase-app-compat.js");
+      importScripts("https://www.gstatic.com/firebasejs/13.5.1/firebase-app-compat.js");
       importScripts(
-          "https://www.gstatic.com/firebasejs/12.19.0/firebase-messaging-compat.js"
+          "https://www.gstatic.com/firebasejs/13.5.1/firebase-messaging-compat.js"
       );
 
       firebase.initializeApp({
